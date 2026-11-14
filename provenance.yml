@@ -11,6 +11,9 @@ artifacts:
   capabilities/amazon-lightsail-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   changelog/amazon-lightsail-changelog.yml:
     method: searched
     evidence: declared in the artifact
@@ -35,14 +38,23 @@ artifacts:
   collections/openapi.postman_collection.json:
     method: unknown
     evidence: no authorship recorded
+  compliance/amazon-lightsail-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
   conformance/amazon-lightsail-conformance.yml:
     method: searched
     evidence: declared in the artifact
   conventions/amazon-lightsail-conventions.yml:
     method: searched
     evidence: declared in the artifact
+  data-license/amazon-lightsail-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/amazon-lightsail-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-lightsail-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/amazon-lightsail-problem-types.yml:
     method: searched
@@ -56,6 +68,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-lightsail-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -68,7 +83,301 @@ artifacts:
   json-ld/json-ld.yml:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-lightsail-allocate-static-ip-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-attach-certificate-to-distribution-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-attach-disk-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-attach-disk-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-attach-instances-to-load-balancer-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-attach-static-ip-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-copy-snapshot-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-bucket-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-certificate-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-certificate-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-contact-method-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-contact-method-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-container-service-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-disk-from-snapshot-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-disk-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-disk-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-disk-snapshot-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-distribution-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-domain-entry-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-domain-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-guisession-access-details-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-instances-from-snapshot-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-key-pair-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-key-pair-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-load-balancer-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-load-balancer-tls-certificate-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-relational-database-from-snapshot-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-create-relational-database-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-delete-alarm-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-delete-bucket-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-delete-contact-method-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-delete-contact-method-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-delete-domain-entry-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-delete-key-pair-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-delete-load-balancer-tls-certificate-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-delete-relational-database-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-detach-static-ip-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-download-default-key-pair-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-enable-add-on-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-endpoint-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-active-names-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-alarms-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-auto-snapshots-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-blueprints-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-blueprints-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-bucket-metric-data-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-buckets-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-buckets-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-bundles-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-bundles-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-certificates-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-certificates-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-cloud-formation-stack-records-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-container-apimetadata-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-container-log-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-container-service-metric-data-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-cost-estimate-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-cost-estimate-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-disks-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-disks-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-distribution-metric-data-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-distributions-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-domains-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-domains-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-instance-snapshots-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-key-pairs-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-key-pairs-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-load-balancer-metric-data-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-load-balancer-tls-policies-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-load-balancers-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-operations-for-resource-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-profile-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-regions-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-regions-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-relational-database-log-events-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-relational-database-metric-data-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-setup-history-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-setup-history-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-static-ips-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-get-static-ips-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-lightsail-instance-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-private-registry-access-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-put-alarm-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-put-alarm-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-release-static-ip-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-reset-distribution-cache-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-send-contact-method-verification-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-send-contact-method-verification-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-set-ip-address-type-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-tag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-tag-resource-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-test-alarm-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-untag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-untag-resource-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-update-bucket-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-update-distribution-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-update-domain-entry-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-update-load-balancer-attribute-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-lightsail-update-relational-database-request-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/json-schema.yml:
@@ -80,7 +389,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -149,9 +458,15 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/amazon-lightsail-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
+  llms/amazon-lightsail-llms-provenance.yml:
+    method: searched
+    evidence: 'derive-llms-provenance.py: harvested'
   llms/amazon-lightsail-llms.txt:
     method: searched
     evidence: 'derive-llms-provenance.py: harvested'
@@ -167,84 +482,72 @@ artifacts:
   mcp/amazon-lightsail-tool-crosswalk.yml:
     method: derived
     evidence: declared in the artifact
-  openapi/_original/amazon-lightsail-openapi.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
-  openapi/_original/amazon-lightsail-openapi_2.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
-  openapi/_original/openapi.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
   openapi/amazon-lightsail-account-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-alarms-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-blockstorage-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-blueprints-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-buckets-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-bundles-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-certificates-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-contact-methods-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-container-services-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-cost-estimate-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-distributions-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-domains-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-instances-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-keypairs-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-load-balancers-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-operations-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-regions-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-relational-databases-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-setup-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-snapshots-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-static-ips-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-lightsail-tags-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   overlays/amazon-lightsail-account-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
@@ -317,6 +620,9 @@ artifacts:
   packages/amazon-lightsail-packages.yml:
     method: searched
     evidence: declared in the artifact
+  patterns/amazon-lightsail-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-lightsail-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -329,7 +635,13 @@ artifacts:
   rate-limits/amazon-lightsail-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
+  regulatory/amazon-lightsail-regulatory-posture.yml:
+    method: searched
+    evidence: declared in the artifact
   rules/amazon-lightsail-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-lightsail-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-lightsail-spectral-rules.yml:
@@ -363,11 +675,21 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   smithy/lightsail-2016-11-28.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/lightsail/service/2016-11-28/lightsail-2016-11-28.json
+      (sha256 a1369b27b599, fetched 2026-11-11T21:11:46+00:00)
+  terms/amazon-lightsail-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-lightsail-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-lightsail-vocabulary.yaml:
     method: unknown
     evidence: no authorship recorded
+  vocabulary/amazon-lightsail-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
   well-known/amazon-lightsail-security.txt:
     method: unknown
     evidence: no authorship recorded

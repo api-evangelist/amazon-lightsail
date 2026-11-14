@@ -1,8 +1,9 @@
 name: Amazon Lightsail
-description: Amazon Lightsail is a virtual private server (VPS) provider and is the easiest way to get started with
-  AWS for developers, small businesses, students, and other users who need a solution to build and host their applications
-  on cloud. Lightsail provides developers compute, storage, and networking capacity and capabilities to deploy and
-  manage websites and web applications in the cloud.
+
+description: Amazon Lightsail is a virtual private server (VPS) provider and is the easiest way to get started with AWS for developers, small
+  businesses, students, and other users who need a solution to build and host their applications on cloud. Lightsail provides developers compute,
+  storage, and networking capacity and capabilities to deploy and manage websites and web applications in the cloud.
+
 deliveryModel:
   model: saas
   open_source: false
@@ -15,7 +16,9 @@ deliveryModel:
   - pricing
   generated: '2026-08-28'
   method: derived
+
 specificationVersion: '0.23'
+
 accessModel:
   pricing: paid
   onboarding: unknown
@@ -29,593 +32,64 @@ accessModel:
   - authentication
   - rate-limits
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
+
 url: https://apis.io/amazon-lightsail
+
 created: '2024-01-15'
+
 modified: '2026-09-17'
-apis:
-- aid: amazon-lightsail:amazon-lightsail-account-api
-  name: Amazon Lightsail Account API
-  description: The Account API from Amazon Lightsail — 14 operation(s) for account.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Account
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-account-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-alarms-api
-  name: Amazon Lightsail Alarms API
-  description: The Alarms API from Amazon Lightsail — 4 operation(s) for alarms.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Alarms
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-alarms-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-blueprints-api
-  name: Amazon Lightsail Blueprints API
-  description: The Blueprints API from Amazon Lightsail — 1 operation(s) for blueprints.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Blueprints
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-blueprints-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-buckets-api
-  name: Amazon Lightsail Buckets API
-  description: The Buckets API from Amazon Lightsail — 11 operation(s) for buckets.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Buckets
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-buckets-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-bundles-api
-  name: Amazon Lightsail Bundles API
-  description: The Bundles API from Amazon Lightsail — 1 operation(s) for bundles.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Bundles
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-bundles-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-certificates-api
-  name: Amazon Lightsail Certificates API
-  description: The Certificates API from Amazon Lightsail — 7 operation(s) for certificates.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Certificates
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-certificates-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-contact-methods-api
-  name: Amazon Lightsail Contact Methods API
-  description: The Contact Methods API from Amazon Lightsail — 4 operation(s) for contact methods.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Contact Methods
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-contact-methods-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-container-services-api
-  name: Amazon Lightsail Container Services API
-  description: >-
-    The Container Services API from Amazon Lightsail — 10 operation(s) for container services.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Container Services
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-container-services-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-cost-estimate-api
-  name: Amazon Lightsail Cost Estimate API
-  description: The Cost Estimate API from Amazon Lightsail — 1 operation(s) for cost estimate.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Cost Estimate
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-cost-estimate-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-distributions-api
-  name: Amazon Lightsail Distributions API
-  description: The Distributions API from Amazon Lightsail — 11 operation(s) for distributions.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Distributions
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-distributions-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-domains-api
-  name: Amazon Lightsail Domains API
-  description: The Domains API from Amazon Lightsail — 7 operation(s) for domains.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Domains
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-domains-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-instances-api
-  name: Amazon Lightsail Instances API
-  description: Lightsail virtual server instance management
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Instances
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-instances-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-load-balancers-api
-  name: Amazon Lightsail Load Balancers API
-  description: The Load Balancers API from Amazon Lightsail — 9 operation(s) for load balancers.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Load Balancer
-  tags_raw:
-  - Load Balancers
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-load-balancers-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-operations-api
-  name: Amazon Lightsail Operations API
-  description: The Operations API from Amazon Lightsail — 3 operation(s) for operations.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags: []
-  tags_raw:
-  - Operations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-operations-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-regions-api
-  name: Amazon Lightsail Regions API
-  description: The Regions API from Amazon Lightsail — 1 operation(s) for regions.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Regions
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-regions-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-relational-databases-api
-  name: Amazon Lightsail Relational Databases API
-  description: >-
-    The Relational Databases API from Amazon Lightsail — 22 operation(s) for relational databases.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Relational Databases
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-relational-databases-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-setup-api
-  name: Amazon Lightsail Setup API
-  description: The Setup API from Amazon Lightsail — 1 operation(s) for setup.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Setup
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-setup-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-snapshots-api
-  name: Amazon Lightsail Snapshots API
-  description: The Snapshots API from Amazon Lightsail — 15 operation(s) for snapshots.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Snapshots
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-snapshots-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-static-ips-api
-  name: Amazon Lightsail Static IPs API
-  description: The Static IPs API from Amazon Lightsail — 6 operation(s) for static ips.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Static IPs
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-static-ips-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-tags-api
-  name: Amazon Lightsail Tags API
-  description: The Tags API from Amazon Lightsail — 2 operation(s) for tags.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Tags
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-tags-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-blockstorage-api
-  name: Amazon Lightsail Blockstorage API
-  description: The blockstorage API from Amazon Lightsail — 6 operation(s) for blockstorage.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Block Storage
-  tags_raw:
-  - blockstorage
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-blockstorage-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
-- aid: amazon-lightsail:amazon-lightsail-keypairs-api
-  name: Amazon Lightsail Keypairs API
-  description: The Keypairs API from Amazon Lightsail — 6 operation(s) for keypairs.
-  humanURL: https://aws.amazon.com/lightsail/
-  baseURL: https://lightsail.us-east-1.amazonaws.com
-  tags:
-  - Keypairs
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-lightsail-keypairs-api-openapi.yml
-  - type: Smithy
-    url: smithy/amazon-lightsail-2016-11-28.json
-  - type: APIReference
-    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
-  - type: Documentation
-    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
-  - type: GettingStarted
-    url: https://aws.amazon.com/lightsail/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/lightsail/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/lightsail/faq/
-  - type: JSONSchema
-    url: json-schema/amazon-lightsail-instance-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-lightsail-context.jsonld
+
+tags:
+- Cloud
+- Compute
+- Virtual Private Server
+- Hosting
+- Containers
+- Database
+- Storage
+- CDN
+- Networking
+- Infrastructure
+- DevOps
+- Amazon Web Services
+tags_raw:
+- Cloud
+- Compute
+- Virtual Private Server
+- Hosting
+- Containers
+- Database
+- Storage
+- CDN
+- Networking
+- Infrastructure
+- DevOps
+- AWS
+
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+
 common:
+- type: Spectral
+  url: rules/amazon-lightsail-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-lightsail-rules.yml
+- type: Spectral
+  url: rules/amazon-lightsail-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-lightsail-vocabulary.yml
+- type: Deprecation
+  url: lifecycle/amazon-lightsail-lifecycle.yml
+- type: Hosts
+  url: hosts/amazon-lightsail-hosts.yml
+- type: Vendors
+  url: vendors/amazon-lightsail-vendors.yml
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
 - type: CapabilityMap
   url: capabilities/amazon-lightsail-capability-edges.yml
   name: Amazon Lightsail Business Capability Map
@@ -758,24 +232,758 @@ common:
 - type: SecurityPolicy
   url: https://aws.amazon.com/security/
   name: AWS security home
+- type: UsageTerms
+  url: terms/amazon-lightsail-terms-of-service.yml
+- type: Attestations
+  url: compliance/amazon-lightsail-compliance.yml
+- type: Eligibility
+  url: eligibility/amazon-lightsail-eligibility.yml
+- type: DataLicense
+  url: data-license/amazon-lightsail-data-license.yml
+
+apis:
+- aid: amazon-lightsail:amazon-lightsail-account-api
+  name: Amazon Lightsail Account API
+  description: The Account API from Amazon Lightsail — 14 operation(s) for account.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Account
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-account-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-set-ip-address-type-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-profile-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-guisession-access-details-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-cloud-formation-stack-records-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-active-names-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-enable-add-on-request-schema.json
+- aid: amazon-lightsail:amazon-lightsail-alarms-api
+  name: Amazon Lightsail Alarms API
+  description: The Alarms API from Amazon Lightsail — 4 operation(s) for alarms.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Alarms
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-alarms-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-put-alarm-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-alarms-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-delete-alarm-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-put-alarm-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-test-alarm-result-schema.json
+- aid: amazon-lightsail:amazon-lightsail-blueprints-api
+  name: Amazon Lightsail Blueprints API
+  description: The Blueprints API from Amazon Lightsail — 1 operation(s) for blueprints.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Blueprints
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-blueprints-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-blueprints-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-blueprints-result-schema.json
+- aid: amazon-lightsail:amazon-lightsail-buckets-api
+  name: Amazon Lightsail Buckets API
+  description: The Buckets API from Amazon Lightsail — 11 operation(s) for buckets.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Buckets
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-buckets-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-bucket-metric-data-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-update-bucket-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-buckets-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-bucket-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-buckets-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-delete-bucket-request-schema.json
+- aid: amazon-lightsail:amazon-lightsail-bundles-api
+  name: Amazon Lightsail Bundles API
+  description: The Bundles API from Amazon Lightsail — 1 operation(s) for bundles.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Bundles
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-bundles-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-bundles-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-bundles-result-schema.json
+- aid: amazon-lightsail:amazon-lightsail-certificates-api
+  name: Amazon Lightsail Certificates API
+  description: The Certificates API from Amazon Lightsail — 7 operation(s) for certificates.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Certificates
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-certificates-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-load-balancer-tls-certificate-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-certificates-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-certificate-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-delete-load-balancer-tls-certificate-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-certificates-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-certificate-result-schema.json
+- aid: amazon-lightsail:amazon-lightsail-contact-methods-api
+  name: Amazon Lightsail Contact Methods API
+  description: The Contact Methods API from Amazon Lightsail — 4 operation(s) for contact methods.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Contact Methods
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-contact-methods-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-contact-method-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-delete-contact-method-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-contact-method-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-delete-contact-method-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-send-contact-method-verification-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-send-contact-method-verification-request-schema.json
+- aid: amazon-lightsail:amazon-lightsail-container-services-api
+  name: Amazon Lightsail Container Services API
+  description: >-
+    The Container Services API from Amazon Lightsail — 10 operation(s) for container services.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Container Services
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-container-services-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-container-service-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-private-registry-access-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-endpoint-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-container-log-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-container-service-metric-data-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-container-apimetadata-result-schema.json
+- aid: amazon-lightsail:amazon-lightsail-cost-estimate-api
+  name: Amazon Lightsail Cost Estimate API
+  description: The Cost Estimate API from Amazon Lightsail — 1 operation(s) for cost estimate.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Cost Estimate
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-cost-estimate-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-cost-estimate-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-cost-estimate-result-schema.json
+- aid: amazon-lightsail:amazon-lightsail-distributions-api
+  name: Amazon Lightsail Distributions API
+  description: The Distributions API from Amazon Lightsail — 11 operation(s) for distributions.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Distributions
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-distributions-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-distribution-metric-data-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-update-distribution-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-distribution-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-attach-certificate-to-distribution-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-distributions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-reset-distribution-cache-result-schema.json
+- aid: amazon-lightsail:amazon-lightsail-domains-api
+  name: Amazon Lightsail Domains API
+  description: The Domains API from Amazon Lightsail — 7 operation(s) for domains.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Domains
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-domains-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-domains-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-domain-entry-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-domain-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-domains-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-update-domain-entry-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-delete-domain-entry-request-schema.json
+- aid: amazon-lightsail:amazon-lightsail-instances-api
+  name: Amazon Lightsail Instances API
+  description: Lightsail virtual server instance management
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Instances
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-instances-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-instance-schema.json
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+- aid: amazon-lightsail:amazon-lightsail-load-balancers-api
+  name: Amazon Lightsail Load Balancers API
+  description: The Load Balancers API from Amazon Lightsail — 9 operation(s) for load balancers.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Load Balancer
+  tags_raw:
+  - Load Balancers
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-load-balancers-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-load-balancer-metric-data-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-load-balancer-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-update-load-balancer-attribute-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-attach-instances-to-load-balancer-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-load-balancer-tls-policies-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-load-balancers-result-schema.json
+- aid: amazon-lightsail:amazon-lightsail-operations-api
+  name: Amazon Lightsail Operations API
+  description: The Operations API from Amazon Lightsail — 3 operation(s) for operations.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags: []
+  tags_raw:
+  - Operations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-operations-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-operations-for-resource-result-schema.json
+- aid: amazon-lightsail:amazon-lightsail-regions-api
+  name: Amazon Lightsail Regions API
+  description: The Regions API from Amazon Lightsail — 1 operation(s) for regions.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Regions
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-regions-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-regions-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-regions-result-schema.json
+- aid: amazon-lightsail:amazon-lightsail-relational-databases-api
+  name: Amazon Lightsail Relational Databases API
+  description: >-
+    The Relational Databases API from Amazon Lightsail — 22 operation(s) for relational databases.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Relational Databases
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-relational-databases-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-relational-database-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-relational-database-metric-data-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-update-relational-database-request-schema.json
+  - type: JSONSchema
+    url: >-
+      json-schema/amazon-lightsail-create-relational-database-from-snapshot-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-relational-database-log-events-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-delete-relational-database-request-schema.json
+- aid: amazon-lightsail:amazon-lightsail-setup-api
+  name: Amazon Lightsail Setup API
+  description: The Setup API from Amazon Lightsail — 1 operation(s) for setup.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Setup
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-setup-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-setup-history-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-setup-history-request-schema.json
+- aid: amazon-lightsail:amazon-lightsail-snapshots-api
+  name: Amazon Lightsail Snapshots API
+  description: The Snapshots API from Amazon Lightsail — 15 operation(s) for snapshots.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Snapshots
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-snapshots-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-instances-from-snapshot-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-disk-from-snapshot-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-copy-snapshot-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-disk-snapshot-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-auto-snapshots-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-instance-snapshots-result-schema.json
+- aid: amazon-lightsail:amazon-lightsail-static-ips-api
+  name: Amazon Lightsail Static IPs API
+  description: The Static IPs API from Amazon Lightsail — 6 operation(s) for static ips.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Static IPs
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-static-ips-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-static-ips-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-static-ips-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-allocate-static-ip-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-attach-static-ip-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-detach-static-ip-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-release-static-ip-result-schema.json
+- aid: amazon-lightsail:amazon-lightsail-tags-api
+  name: Amazon Lightsail Tags API
+  description: The Tags API from Amazon Lightsail — 2 operation(s) for tags.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Tags
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-tags-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-untag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-tag-resource-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-tag-resource-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-untag-resource-result-schema.json
+- aid: amazon-lightsail:amazon-lightsail-blockstorage-api
+  name: Amazon Lightsail Blockstorage API
+  description: The blockstorage API from Amazon Lightsail — 6 operation(s) for blockstorage.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Block Storage
+  tags_raw:
+  - blockstorage
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-blockstorage-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-disk-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-attach-disk-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-disks-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-disks-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-attach-disk-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-disk-result-schema.json
+- aid: amazon-lightsail:amazon-lightsail-keypairs-api
+  name: Amazon Lightsail Keypairs API
+  description: The Keypairs API from Amazon Lightsail — 6 operation(s) for keypairs.
+  humanURL: https://aws.amazon.com/lightsail/
+  baseURL: https://lightsail.us-east-1.amazonaws.com
+  tags:
+  - Keypairs
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-lightsail-keypairs-api-openapi.yml
+  - type: Smithy
+    url: smithy/amazon-lightsail-2016-11-28.json
+  - type: APIReference
+    url: https://docs.aws.amazon.com/lightsail/2016-11-28/api-reference/Welcome.html
+  - type: Documentation
+    url: https://docs.aws.amazon.com/lightsail/latest/userguide/what-is-amazon-lightsail.html
+  - type: GettingStarted
+    url: https://aws.amazon.com/lightsail/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/lightsail/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/lightsail/faq/
+  - type: JSONLD
+    url: json-ld/amazon-lightsail-context.jsonld
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-key-pairs-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-get-key-pairs-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-delete-key-pair-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-key-pair-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-download-default-key-pair-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-lightsail-create-key-pair-result-schema.json
 maintainer:
   name: Kin Lane
   email: kin@apievangelist.com
+
 x-parent: amazon-web-services
+
 x-relationship: product
-tags:
-- Cloud
-- Compute
-- Virtual Private Server
-- Hosting
-- Containers
-- Database
-- Storage
-- CDN
-- Networking
-- Infrastructure
-- DevOps
-- Amazon Web Services
+
 tags_raw:
 - Cloud
 - Compute
@@ -789,11 +997,8 @@ tags_raw:
 - Infrastructure
 - DevOps
 - AWS
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
 x-enrichment:
-  date: '2026-09-17'
+  date: '2026-11-11'
   status: enriched
-  artifacts_added: 23
-  pass: local-v3
+  artifacts_added: 3
+  pass: local-v6
